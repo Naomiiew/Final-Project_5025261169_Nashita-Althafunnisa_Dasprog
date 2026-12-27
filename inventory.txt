@@ -1,0 +1,5 @@
+Semen|Semen Gresik|50 kg|70000
+Cat|Nippon Paint|Putih 5 kg|150000
+Keramik|Roman|40x40 cm|85000
+Sanitasi|Kran Air|Stainless Steel|75000
+Elektronik|Stop Kontak|2 Lubang|35000
