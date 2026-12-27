@@ -6,7 +6,6 @@
 #include <errno.h>
 #include <conio.h>
 #include <windows.h>
-
 #define MAX 100
 typedef struct {
     char kategori[20], nama[50], deskripsi[100];
@@ -17,7 +16,7 @@ Barang data[MAX];
 int jumlahBarang = 0;
 char kategori[5][20] = {"Semen","Cat","Keramik","Sanitasi","Elektronik"};
 
-// Angka positif tanpa titik atau huruf.
+
 int angka(const char *s) {
     if (!*s || strspn(s,"0123456789") != strlen(s)) return 0;
     errno = 0;
@@ -63,7 +62,7 @@ int bacaData(void) {
     return berhasil;
 }
 
-// Ganti file lama hanya setelah semua baris berhasil ditulis.
+
 int simpanData(void) {
     FILE *f = fopen("inventory.tmp","w");
     if (!f) return 0;
@@ -163,7 +162,7 @@ int hapusData(void) {
     char jawab[8];
     input("(Y/N): ",jawab,sizeof jawab);
     if (strcmp(jawab,"y") && strcmp(jawab,"Y")) return 0;
-    // Geser barang setelah posisi yang dihapus.
+
     for (; i<jumlahBarang-1; i++) data[i]=data[i+1];
     jumlahBarang--;
     return 1;
