@@ -7,6 +7,7 @@
 #include <conio.h>
 #include <windows.h>
 #define MAX 100
+
 typedef struct {
     char kategori[20], nama[50], deskripsi[100];
     int harga;
